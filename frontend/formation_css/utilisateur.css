@@ -1,0 +1,167 @@
+/* Modernisation de la table */
+.table {
+  border-collapse: collapse;
+  font-size: 0.95rem;
+}
+
+.table thead {
+  background-color: #0d6efd;
+  color: #fff;
+}
+
+.table th, .table td {
+  vertical-align: middle;
+  padding: 12px 10px;
+  border-bottom: 1px solid #dee2e6;
+}
+
+.table-striped tbody tr:nth-of-type(odd) {
+  background-color: #f8f9fa;
+}
+
+.table-striped tbody tr:hover {
+  background-color: #e2edff;
+  transition: background-color 0.2s ease-in-out;
+}
+
+/* Style des boutons */
+.btn-detail {
+  font-size: 0.85rem;
+  padding: 6px 12px;
+  background-color: #6c757d;
+  color: white;
+  border: none;
+  border-radius: 6px;
+}
+
+.btn-detail:hover {
+  background-color: #fd7e14;
+}
+
+/* Zone de recherche */
+.filter-input {
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ced4da;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+/* Titre principal */
+.titre h2 {
+  margin: 25px 0 10px 0;
+  font-weight: 600;
+  color: #333;
+  font-size: 1.6rem;
+  text-align: center;
+}
+
+/* Carte contenant la table */
+.card {
+  border-radius: 12px;
+  border: none;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+}
+
+
+
+.search-container {
+    margin-left: 40px;  /* ← ajuste ici la marge gauche */
+    margin-right: 30px;
+    margin-bottom: 30px;
+}
+
+/* État badge */
+.badge {
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 14px;
+}
+
+.bg-success {
+    background-color: #28a745 !important;
+}
+
+.bg-danger {
+    background-color: #dc3545 !important;
+}
+
+
+
+
+/* Marges latérales pour le tableau (conteneur .card) */
+.card {
+  margin-left: 30px;
+  margin-right: 30px;
+}
+
+/* Décalage vers la droite du champ de recherche */
+.entete-page .filter-input {
+  margin-left: 40px; /* ajuste la valeur selon ton besoin */
+  width: 50%;
+}
+
+.btn-warning,
+.btn-danger {
+    font-size: 0.85rem;
+    padding: 6px 12px;
+    border-radius: 6px;
+    color: white;
+    border: none;
+    background-color: #6c757d; /* gris par défaut */
+}
+.btn-gris {
+    background-color: #6c757d;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 6px 12px;
+    font-size: 0.85rem;
+    margin: 2px;
+    display: inline-block;
+    text-align: center;
+    text-decoration: none;
+}
+
+.btn-gris:hover {
+    background-color: #5a6268;
+}
+
+
+.btn-warning {
+    background-color: #e67e00; /* Orange foncé */
+    color: white;
+    border: none;
+}
+
+.btn-warning:hover {
+    background-color: #cc6600; /* Teinte encore plus foncée au survol */
+}
+/* === Notification de succès === */
+.popup-notification {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: #e6ffe6;
+  border: 2px solid #00cc66;
+  padding: 20px 30px;
+  border-radius: 15px;
+  display: none;
+  z-index: 9999;
+  text-align: center;
+  box-shadow: 0 0 15px rgba(0,0,0,0.2);
+  animation: fadeInOut 3s ease forwards;
+}
+
+.popup-notification .icon {
+  font-size: 50px;
+  color: green;
+  margin-bottom: 10px;
+}
+
+@keyframes fadeInOut {
+  0%   { opacity: 0; transform: translate(-50%, -60%); }
+  10%  { opacity: 1; transform: translate(-50%, -50%); }
+  90%  { opacity: 1; }
+  100% { opacity: 0; transform: translate(-50%, -60%); }
+}

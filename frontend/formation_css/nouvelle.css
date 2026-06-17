@@ -1,0 +1,842 @@
+
+
+/* Modal background overlay */
+.modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: 999;
+}
+
+/* Modal content box */
+.modal-content {
+    background-color: #fff;
+    padding: 20px;
+    margin: 10% auto;
+    width: 400px;
+    border-radius: 8px;
+    position: relative;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    animation: fadeIn 0.3s ease-in-out;
+}
+
+/* Fade-in animation */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Form spacing */
+.modal-content p {
+    margin: 10px 0;
+}
+
+/* Textarea */
+.modal-content textarea {
+    width: 100%;
+    height: 80px;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    resize: vertical;
+}
+
+/* Buttons */
+.modal-content button {
+    padding: 8px 12px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.modal-content button[type="submit"] {
+    background-color: #007BFF;
+    color: white;
+    margin-right: 10px;
+}
+
+.modal-content button[type="button"] {
+    background-color: #ccc;
+    color: black;
+}
+
+.modal-content button:hover {
+    opacity: 0.9;
+}
+
+/* Styles pour le tableau d'historique amélioré */
+.history-table {
+    border-collapse: separate;
+    border-spacing: 0;
+    width: 100%;
+    border: none;
+    border-radius: 8px;
+    overflow-y: auto;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    margin-bottom: 20px;
+}
+.history-table th, 
+.history-table td {
+    border: none;
+    border-bottom: 1px solid #eeeeee; /* Ligne très légère pour la séparation visuelle */
+    padding-left: 15px;
+    padding-right: 15px;
+}
+
+
+/* Garder les en-têtes bien distincts */
+.history-table thead th {
+    border: none;
+    box-shadow: 0 2px 3px rgba(0,0,0,0.1); /* Ombre légère pour séparer l'en-tête */
+}
+
+/* Conserver l'effet de survol mais sans bordures */
+.history-table tbody tr:hover {
+    background-color: #f0f0f0;
+    transition: background-color 0.2s ease;
+}
+.history-table thead {
+    background: linear-gradient(135deg, #f39c12, #e67e22);
+    color: white;
+}
+
+.history-table th {
+    padding: 12px 15px;
+    text-align: left;
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: 14px;
+    border: none;
+}
+
+.history-table td {
+    padding: 10px 10px;
+    border-bottom: 1px solid #eee;
+    font-size: 14px;
+}
+
+.history-table tbody tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+
+.history-table tbody tr:last-child td {
+    border-bottom: none;
+    
+}
+
+.history-table i {
+    margin-right: 5px;
+}
+
+/* Styles pour la boîte d'information */
+.info-box {
+    background-color: #f8f9fa;
+    border-left: 4px solid #f39c12;
+    border-radius: 5px;
+    padding: 25px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.info-box h3 {
+    color: #2c3e50;
+    margin-bottom: 20px;
+    font-size: 1.5rem;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+}
+
+.info-box h3 i {
+    color: #f39c12;
+    margin-right: 10px;
+    font-size: 1.3em;
+}
+
+.info-content {
+    color: #5a5a5a;
+}
+
+.step-container {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.step-number {
+    background-color: #f39c12;
+    color: white;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    margin-right: 15px;
+    flex-shrink: 0;
+}
+
+.step-text {
+    font-size: 15px;
+}
+
+.highlight-btn {
+    background-color: #f5d29a;
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-weight: 500;
+    color: #333;
+}
+
+.info-note {
+    background-color: #e8f4fd;
+    padding: 12px 15px;
+    border-radius: 4px;
+    margin-top: 20px;
+    font-size: 14px;
+    color: #5a5a5a;
+    border-left: 3px solid #3498db;
+}
+
+.info-note i {
+    color: #3498db;
+    margin-right: 5px;
+}
+
+/* Style pour les messages d'alerte */
+.alert {
+    padding: 15px;
+    margin-bottom: 20px;
+    border: 1px solid transparent;
+    border-radius: 4px;
+}
+
+.alert-info {
+    color: #31708f;
+    background-color: #d9edf7;
+    border-color: #bce8f1;
+}
+
+.alert-danger {
+    color: #a94442;
+    background-color: #f2dede;
+    border-color: #ebccd1;
+}
+
+/* Styles pour les informations de la personne */
+.person-info {
+    background-color: #fafafa;
+    padding: 15px;
+    border-radius: 5px;
+    margin-bottom: 15px;
+    border-left: 4px solid #f39c12;
+}
+
+.highlight-name {
+    color: #2c3e50;
+    font-weight:bolder;
+    font-size: x-large;
+}
+
+.highlight-matricule {
+    font-weight: bold;
+    color: #e74c3c;
+    font-size: 15px;
+
+}
+
+/* Style pour le compteur de résultats */
+.history-counter {
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+.badge {
+    display: inline-block;
+    padding: 5px 10px;
+    font-size: 12px;
+    font-weight: bold;
+    color: white;
+    background-color: #3498db;
+    border-radius: 20px;
+}
+
+.bg-primary {
+    background-color: #3498db;
+}
+
+/* Container pour le tableau avec scrollbar */
+.table-container {
+    
+    overflow-y: auto;
+    border-radius: 8px;
+    border: 1px solid #eee;
+}
+
+/* Style de la scrollbar */
+.table-container::-webkit-scrollbar {
+    width: 8px;
+}
+
+
+.table-container::-webkit-scrollbar-thumb {
+    background: #f39c12;
+    border-radius: 4px;
+}
+
+.table-container::-webkit-scrollbar-thumb:hover {
+    background: #e67e22;
+}
+
+/* Optimisation de la section info personne */
+.person-info {
+    background-color: #fafafa;
+    padding: 10px 15px;
+    border-radius: 5px;
+    margin-bottom: 12px;
+    border-left: 4px solid #f39c12;
+}
+
+.person-info h4 {
+    margin: 0;
+    font-size: 16px;
+}
+
+.person-info p {
+    margin: 5px 0 0 0;
+    font-size: 14px;
+}
+
+
+/* Message si aucune formation trouvée */
+.no-history-message {
+    text-align: center;
+    padding: 20px;
+    background-color: #f9f9f9;
+    border-radius: 8px;
+    margin: 15px 0;
+    color: #666;
+    font-style: italic;
+}
+
+
+/**************************** CSS POPOUP HISTORIQUE ****************************/
+
+
+/* Fond sombre de la popup */
+.modall {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.4);
+    display: none;
+    backdrop-filter: blur(2px);
+    z-index: 1000;
+}
+
+/* Affichage de la pop-up quand elle est ciblée par l'ancre */
+.modall:target {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    animation: fadeIn 0.3s ease-in-out;
+}
+
+/* Contenu de la pop-up */
+.modal-contentt {
+    position: fixed; 
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: #ebf5ff;
+    width: 80%;
+    max-width: 1000px;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.3);
+    font-family: 'Arial', sans-serif;
+    overflow-x: auto;
+    z-index: 1100;
+}
+
+
+
+/* Titre */
+.modal-contentt h2 {
+    font-size: 28px;
+    color: #0a5c75;
+    margin-bottom: 10px;
+}
+
+/* Sous-titre */
+.modal-contentt p {
+    font-size: 16px;
+    color: #444;
+    margin-bottom: 20px;
+}
+
+/* Tableau responsive */
+.table-responsivee {
+    max-height: 400px;
+    overflow-y: auto;
+    margin-top: 15px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+}
+
+/* Style des cellules de tableau */
+.table th,
+.table td {
+    text-align: center;
+    vertical-align: middle;
+    padding: 10px;
+    font-size: 14px;
+}
+
+.table thead {
+    background-color: #0a5c75;
+    color: white;
+}
+
+/* Bouton de fermeture */
+.closee {
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    font-size: 28px;
+    color: #666;
+    text-decoration: none;
+    font-weight: bold;
+    cursor: pointer;
+    transition: color 0.2s;
+}
+
+.closee:hover {
+    color: #f39c12;
+}
+
+/* Animation */
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+/******************************* CSS DU TABLEAU DE NOUVELLE INSCRIPTION*************************/
+
+.titre {
+    font-weight: bold; 
+    font-size: 30px;
+    text-align: center;
+}
+
+.container {
+    margin-top: 20px;
+}
+
+.header-container {
+    position: sticky;
+    top: 40px;
+    left: 0;
+    width: 100%;
+    padding: 20px 0;
+    background-color: #f4f4f4;
+    text-align: center;
+    z-index: 999;
+    display: inline-block;
+}
+.sticky-right {
+    position: sticky;
+    right: 0;
+    background-color: white;
+    z-index: 2;
+    box-shadow: -5px 0 5px -5px rgba(0, 0, 0, 0.2);
+}
+
+/* Pour conserver le fond coloré lors du survol */
+tr:hover .sticky-right {
+    background-color: #e6f7ff;
+}
+
+/* Pour conserver l'alternance des couleurs */
+tr:nth-child(even) .sticky-right {
+    background-color: #f9f9f9;
+}
+
+tr:nth-child(odd) .sticky-right {
+    background-color: #ffffff;
+}
+
+/* Pour l'en-tête également */
+thead .sticky-right {
+    background-color: #e68900;
+    right: 0;
+    z-index: 3;
+}
+.card-container {
+    position: sticky;
+    top: 150px;
+    left: 50%;
+    width: 90%;
+    margin-left: 5%;
+    margin-right: 5%;
+   /* max-width: 1200px;*/
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0px 4px 6px rgba(0,0,0,0.1);
+    padding: 20px;
+    z-index: 999;
+    display: inline-block;
+    
+}
+
+.content-wrapper {
+    margin-top: 30px;
+    overflow-x: auto;
+    position: relative;
+}
+
+.card {
+    width: 90%;
+    margin-left: 5%;
+    margin-right: 5%;
+}
+
+.btn-warning {
+    background-color: #ff9900;
+    color: black;
+    border-radius: 5px;
+}
+
+.btn-warning:hover {
+    background-color: #e68900;
+}
+
+.btn-success {
+    background-color: #28a745;
+    color: white;
+    border-radius: 5px;
+}
+
+.btn-success:hover {
+    background-color: #218838;
+}
+/* Professional Table Styling */
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    font-family: 'Arial', sans-serif;
+    margin-bottom: 2rem;
+}
+
+.thead-dark th {
+    background-color: #e68900;
+    color: white;
+    padding: 15px;
+    text-align: center;
+    font-weight: 600;
+    font-size: 14px;
+    text-transform: uppercase;
+    border: 1px solid white;
+}
+
+.table td {
+    padding: 12px;
+    font-size: 13px;
+    color: #333;
+    border: 1px solid #e0e0e0;
+    vertical-align: middle;
+}
+
+/* Subtle Row Styling */
+.table tbody tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+.table tbody tr:hover {
+    background-color: #f5f5f5;
+}
+
+/* Professional Button Styling */
+
+.btn-valid {
+    color: #218838;
+    background-color: white;
+    padding: 8px 16px;
+    border-radius: 4px;
+    border: 1px solid white;
+}
+.btn-valid:hover{
+    color: white;
+    background-color: #218838;
+}
+.btn-invalid{
+    color: #dc3545;
+    background-color: white;
+    padding: 8px 16px;
+    border-radius: 4px;
+    border: 1px solid white;
+
+}
+.btn-invalid:hover{
+    color: white;
+    background-color: #dc3545;
+}
+.btn-delete{
+    color: #dc3545;
+    background-color: white;
+    padding: 8px 16px;
+    border-radius: 4px ;
+        border: 1px solid white;
+
+}
+.btn-delete:hover{
+    color: white;
+    background-color: #dc3545;
+}
+.btn-history{
+    color: 07566e;
+    background-color: white;
+    padding: 8px 16px;
+    border-radius: 4px;
+    border: 1px solid white;
+    
+}
+.btn-history:hover{
+    color: white;
+    background-color: 07566e;
+    
+}
+
+.btn-warning {
+    background-color: #e68900;
+    color: white;
+    border: 1px solid #d67900;
+}
+
+.btn-warning:hover {
+    background-color: #d67900;
+}
+
+.btn-success {
+    background-color: #28a745;
+    color: white;
+    border: 1px solid #218838;
+}
+
+.btn-success:hover {
+    background-color: #218838;
+}
+
+/* Professional Card Container */
+.card-container {
+    background-color: white;
+    border: 1px solid #e0e0e0;
+    border-radius: 4px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+/* Status Indicators */
+.status-badge {
+    padding: 4px 8px;
+    border-radius: 3px;
+    font-size: 12px;
+    font-weight: normal;
+}
+
+.status-badge.pending {
+    background-color: #ffd700;
+    color: #000;
+    border: 1px solid #e6c200;
+}
+
+.status-badge.approved {
+    background-color: #28a745;
+    color: white;
+    border: 1px solid #218838;
+}
+
+.status-badge.rejected {
+    background-color: #dc3545;
+    color: white;
+    border: 1px solid #c82333;
+}
+
+/* Professional Header */
+.header-container {
+    background-color: #f8f8f8;
+    border-bottom: 1px solid #e0e0e0;
+    padding: 15px 0;
+}
+
+.titre {
+    color: #333;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+/* Search Input Styling */
+.filter-input {
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    padding: 8px 12px;
+    font-size: 14px;
+}
+
+.filter-input:focus {
+    border-color: #e68900;
+    outline: none;
+}
+
+/* Action Buttons in Table */
+.action-btn {
+    padding: 4px 8px;
+    border: 1px solid #ccc;
+    background-color: white;
+    color: #333;
+    border-radius: 3px;
+    font-size: 13px;
+}
+
+.action-btn:hover {
+    background-color: #f5f5f5;
+}
+
+/* Print Optimization */
+@media print {
+    .table {
+        border: 1px solid #000;
+    }
+    
+    .table th {
+        background-color: #fff !important;
+        color: #000 !important;
+        border: 1px solid #000 !important;
+    }
+    
+    .table td {
+        border: 1px solid #000 !important;
+    }
+}
+
+
+
+
+
+/* Button Styles */
+.btn { /* Base button styles */
+    padding: 8px 16px;
+    border-radius: 4px;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease; /* Smooth color transitions */
+}
+
+.btn-primary {
+    background-color: #007bff; /* Bootstrap blue */
+    color: white;
+}
+
+.btn-primary:hover {
+    background-color: #0069d9;
+}
+
+.btn-success {
+    background-color: #28a745; /* Bootstrap green */
+    color: white;
+}
+
+.btn-success:hover {
+    background-color: #218838;
+}
+
+.btn-danger {
+    background-color: #dc3545; /* Bootstrap red */
+    color: white;
+}
+
+.btn-danger:hover {
+    background-color: #c82333;
+}
+
+.btn-warning {
+    background-color: #ffc107; /* Bootstrap yellow */
+    color: black;
+}
+
+.btn-warning:hover {
+    background-color: #e0a800;
+}
+
+/* Colonne d'Action Sticky */
+.action-column {
+    position: -webkit-sticky; 
+    position: sticky;
+    right: 0; /* Fixe à droite */
+    background-color: #f4f4f4;
+    z-index: 10;
+    box-shadow: -2px 0 5px rgba(0, 0, 0, 0.2); 
+    
+}
+
+.table-responsive {
+    position: relative; 
+    display: block;
+    overflow-x: auto;
+    white-space: nowrap;
+    width: 100%;
+    max-width: 100%;
+    border-collapse: collapse; 
+}
+
+/* Styles de la Table */
+.table {
+    width: 100%;
+    border-collapse: collapse;
+}thead th.action-column {
+    background-color: #e68900; 
+    color: black; 
+}
+
+tbody td.action-column {
+    background-color: #ffffff;
+    border: 1px solid #ddd; 
+}
+
+/* Styles pour le tableau */
+.table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.th, .td {
+    padding: 12px;
+    border: 1px solid #ffffff;
+    text-align: center;
+}
+
+.thead-dark th {
+    background-color: #e68900; 
+    color: black; 
+}
+
+
+/* Styles de la colonne d'action */
+.action-column {
+    position: -webkit-sticky; 
+    position: sticky;
+    right: 0;
+    z-index: 10;
+    box-shadow: -2px 0 5px rgba(0, 0, 0, 0.2); /* Ombre pour distinguer la colonne */
+}

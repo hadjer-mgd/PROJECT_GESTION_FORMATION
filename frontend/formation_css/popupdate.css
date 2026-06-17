@@ -1,0 +1,117 @@
+/* popupdate.css */
+/* Style pour cacher la pop-up par défaut */
+.date-modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.37); /* Fond semi-transparent */
+    display: none; /* Caché par défaut */
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+/* Style général du pop-up */
+.date-modal-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    height: 100%;
+}
+
+.date-modal-box {
+    background: #ebf5ff; /* Fond de la popup */
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+    font-family: 'Arial', sans-serif;
+    width: auto; /* Laisser la largeur s'adapter au contenu */
+    max-width: 800px; /* Largeur maximale */
+    min-width: 400px; /* Largeur minimale */
+    position: relative;
+}
+
+/* Titre du pop-up */
+.date-modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px; /* Espacement sous le titre */
+}
+
+.date-modal-title {
+    font-size: 24px; /* Augmenter la taille du titre */
+    color: #09566d;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+/* Espacement et style du texte */
+.date-modal-body p {
+    font-size: 16px; /* Agrandir légèrement la taille de la police */
+    color: #555;
+    margin-bottom: 20px;
+}
+
+/* Style des labels */
+.date-form-group label {
+    display: block;
+    font-size: 14px;
+    color: #555;
+    font-weight: bold;
+    text-align: left;
+    margin-top: 10px;
+}
+
+/* Style des champs de formulaire */
+.date-form-group input,
+.date-form-group select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 1px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+/* Style du bouton de confirmation */
+.date-modal-footer button {
+    background-color: #09566d;
+    color: white;
+    padding: 8px 16px; /* Réduire le padding pour rendre les boutons plus petits */
+    border: none;
+    border-radius: 6px;
+    font-size: 14px; /* Réduire la taille de la police pour les boutons */
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 15px;
+    transition: background 0.1s ease-in-out;
+}
+.date-modal-footer button:hover {
+    background-color: #065f6c;
+    color: #f7f5f5;
+}
+
+
+/* Style du bouton de fermeture - simple croix */
+.date-modal-close {
+    position: absolute;
+    top: 10px;  /* Positionner la croix en haut de la popup */
+    right: 10px; /* Positionner la croix à droite */
+    font-size: 20px; /* Agrandir la croix */
+    font-weight: bold;
+    color: #5e5757;
+    background: none;  /* Pas de fond */
+    border: none;      /* Pas de bordure */
+    cursor: pointer;
+    padding: 10px; /* Ajouter un peu d'espace autour de la croix */
+    z-index: 1001;  /* S'assurer que la croix reste au-dessus du contenu */
+}
+
+.date-modal-close:hover {
+    color: rgb(253, 152, 1);
+}

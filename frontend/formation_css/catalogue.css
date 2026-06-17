@@ -1,0 +1,91 @@
+
+.titre {
+    font-weight: bold; 
+    font-size: 30px;
+    text-align: center;
+}
+
+
+
+.content-wrapper .card {
+    border-radius: 10px;
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15) !important;
+}
+
+@media (max-width: 767.98px) {
+    .content-wrapper .col-md-6:first-child {
+        margin-bottom: 30px;
+    }
+}
+
+
+/* Ajouter une bordure verticale entre les deux tableaux sur les écrans moyens et grands */
+@media (min-width: 768px) {
+    .content-wrapper .col-md-6:first-child {
+        border-right: 1px solid #dee2e6;
+        padding-right: 15px;
+    }
+    .content-wrapper .col-md-6:last-child {
+        padding-left: 15px;
+    }
+}
+
+.container {
+    margin-top: 40px;
+}
+
+.header-container {
+    position: sticky;
+    top: 78px;
+    left: 0;
+    width: 100%;
+    padding: 20px 0;
+    background-color: #f4f4f4;
+    text-align: center;
+    z-index: 999;
+    display: inline-block;
+}
+
+
+.card-container {
+    position: sticky;
+    top: 150px;
+    left: 50%;
+    width: 90%;
+    margin-left: 5%;
+    margin-right: 5%;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0px 4px 6px rgba(0,0,0,0.1);
+    padding: 20px;
+    z-index: 999;
+    display: inline-block;
+    
+}
+.content-wrapper{
+    margin-top: 50px;
+}
+.card{
+    width: 90%;
+    margin-left: 5%;
+    margin-right: 5%;
+}
+
+.table {
+    width: 100%;
+    border-collapse: collapse;
+}
+.thead-dark th{
+    background-color: #e68900;
+    color: black;
+    padding: 10px;
+    text-align: center;
+}
+tr:hover{
+    background-color: #f1f1f1;
+}
+
+
+.filter-input {
+    width: 30%;
+}

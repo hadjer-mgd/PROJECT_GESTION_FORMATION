@@ -1,0 +1,108 @@
+/* Style pour cacher la pop-up par défaut */
+.modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 900%;
+    height: 500%;
+    background-color: rgba(0, 0, 0, 0.37);
+    display: none; /* Caché par défaut */
+    z-index: 1000; /* Assure que le modal est au-dessus */
+}
+
+/* Afficher la pop-up quand on clique sur le lien */
+.modal:target {
+    display: block;
+    overflow: hidden;
+}
+
+/* Style général du pop-up centré */
+.modal-content {
+    background: #ebf5ff; /* Blanc propre */
+    width: 50%;
+    max-width:500px;
+    max-height: 85vh; /* Limite la hauteur pour éviter le débordement */
+    padding: 50px;
+    border-radius: 15px;
+    text-align: center;
+
+    /* Centrage */
+    position: fixed;
+    top: 35%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+    font-family: 'Arial', sans-serif;
+}
+
+/* Titre du pop-up */
+.modal-content h2 {
+    font-size: 22px;
+    color: #09566d;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+/* Espacement et style du texte */
+.modal-content p {
+    font-size: 14px;
+    color: #555;
+    margin-bottom: 20px;
+}
+
+/* Style des labels */
+.modal-content label {
+    display: block;
+    font-size: 14px;
+    color: #555;
+    font-weight: bold;
+    text-align: left;
+    margin-top: 10px;
+}
+
+/* Style des champs de formulaire */
+.modal-content input,
+.modal-content select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 1px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+/* Style du bouton */
+.modal-content button {
+    background-color: #09566d;
+    color: rgb(255, 255, 255);
+    padding: 12px 20px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 15px;
+    transition: background 0.1s ease-in-out;
+}
+
+.modal-content button:hover {
+    background-color: #09566d;
+    color: #f7f5f5;
+} 
+
+/* Style du bouton de fermeture */
+.close {
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    font-size: 24px;
+    font-weight: bold;
+    color: #5e5757;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.close:hover {
+    color: rgb(253, 152, 1);
+}

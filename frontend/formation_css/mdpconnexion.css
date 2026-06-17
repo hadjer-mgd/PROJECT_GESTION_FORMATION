@@ -1,0 +1,186 @@
+/* fond  dégradé */
+body {
+    background: linear-gradient(to top right,#ebf6fa, #e1f9fd,#dbf1f8, #ebf6ff);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+/* Conteneur principal */
+.login-container {
+    width: 75%;
+    max-width: 1000px;
+    height: 500px;
+    display: flex;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.1);
+    background: rgb(255, 255, 255);
+    position: relative;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+/* Partie gauche */
+.left-side {
+    width: 50%;
+    background: linear-gradient(to top right , #d7f1fd93,#cce7fdc9 ,#cae9fd96,#f3fafffa);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+/* Partie droite */
+.right-side {
+    width: 60%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 40px;
+}
+
+/* Image du logo */
+.right-side img {
+    width: 110px;
+    position: absolute;
+    top: 20px;
+    right: 20px;
+
+}
+
+/* Formulaire */
+.login-form {
+    width: 90%;
+    margin-top: 100px;
+}
+
+.input-group {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    background: #d2edff;
+    border-radius: 8px;
+    padding: 10px;
+    margin: 10px 0;
+}
+
+.input-group-text {
+    background: none;
+    border: none;
+    font-size: 18px;
+    color: #04041f;
+}
+
+.form-control {
+    border: none;
+    background: none;
+    outline: none;
+    font-size: 16px;
+    
+}
+
+/* Bouton */
+.btn {
+    width: 100%;
+    height: 45px;
+    background: linear-gradient(to right, #09566d , #aad9fff6 );
+    border: none;
+    color: rgb(255, 255, 255);
+    border-radius: 8px;
+    font-size: 18px;
+    font-family: 'poppins' , sans-serif;
+    font-weight:bold;
+   
+    cursor: pointer;
+}
+
+.btn:hover {
+    background: linear-gradient(to left, #ff7b00ce, #f7bf77 );
+}
+
+/* Responsive */
+@media screen and (max-width: 768px) {
+    .login-container {
+        flex-direction: column;
+        height: auto;
+    }
+
+    .left-side, .right-side {
+        width: 100%;
+        padding: 20px;
+    }
+}
+
+
+.gestion-title {
+    font-size: 28px; 
+    font-weight: 600;
+    font-family: 'Poppins', sans-serif; 
+    color: #2C3E50;
+    text-transform: uppercase; 
+    letter-spacing: 1.2px;
+    text-align: left;
+    margin-bottom: 15px; 
+}
+.gestion-title { 
+        position: relative;
+        display: inline-block;
+}
+
+.gestion-title::after {
+        content: "";
+        width: 80px; 
+        height: 4px; 
+        background: #d88033; 
+        position: absolute;
+        bottom: -5px;
+        left: 0;
+        border-radius: 2px;
+} 
+
+.gestion-title {
+    font-size: 32px; 
+    font-weight: 700; 
+    font-family: 'Inter', sans-serif;
+    color: #050649; 
+    text-transform: capitalize;
+    letter-spacing: 1px; 
+    text-align: left; 
+    margin-bottom: 20px; 
+
+    position: relative;
+    display: inline-block;
+}
+
+.error-message {
+    color: red;
+    font-size: 0.9rem;
+    margin-top: -5px;
+    margin-bottom: 10px;
+    text-align: left;
+    padding-left: 10px;
+}
+
+.password-container {
+    position: relative;
+    width: 100%;
+}
+
+.toggle-password {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    z-index: 10;
+    color: #999;
+}
+
+.input-group {
+    position: relative;
+}

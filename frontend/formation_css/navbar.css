@@ -1,0 +1,157 @@
+/* Style du dropdown */
+.user .dropdown-menu , .settings .dropdown-menu{
+    min-width: 220px;
+    border-radius: 10px;
+    border: none;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.15);
+    transform: translateY(10px);
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.3s ease-in-out;
+}
+
+/* Affichage fluide du dropdown */
+.user .dropdown-menu.show, .settings .dropdown-menu.show {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+    background-color: rgba(238, 238, 238, 0.932);
+
+}
+
+/* Style des liens du dropdown */
+.user .dropdown-item , .settings .dropdown-item {
+    font-size: 14px;
+    padding: 10px 15px;
+    transition: background 0.2s ease;
+    border-radius: 5px;
+}
+
+/* Effet au survol */
+.user .dropdown-item:hover, .settings .dropdown-item:hover {
+    background: rgba(233, 142, 24, 0.39);
+}
+
+
+
+/* Style pour cacher la pop-up par défaut */
+.modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.37);
+    display: none; 
+}
+
+
+.user, .settings {
+    margin-left: auto;
+}
+
+.nav-link {
+    display: flex; 
+    align-items: center; 
+    padding: 8px 12px; 
+    color: rgba(230, 230, 230, 0.719); 
+}
+
+
+/* Délai d'apparaître des icônes pour uniformité */
+.user .dropdown-menu, .settings .dropdown-menu {
+    min-width: 220px;
+    border-radius: 10px;
+    margin-top: 0; 
+}
+
+
+.nav-link.active {
+    color: rgb(255, 255, 255) !important; 
+    font-weight: bold;
+    font-size: large; 
+    border-radius: 5px;
+    padding: 8px 12px; 
+}
+body{
+    background-color: rgba(243, 243, 243, 0.925);
+}
+
+/* Style de la barre de navigation */
+.navbar {
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center; 
+    background-color: #2b5881;
+    position: sticky;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+/* Conteneur pour les éléments de navigation et les icônes */
+.navbar-nav {
+    display: flex; 
+    margin-right: auto; 
+}
+
+/* Styles pour les items de navigation */
+.nav-item {
+    display: flex; 
+    align-items: center;
+    padding: 0 15px; 
+}
+
+
+
+/* Espace entre les icônes */
+.user, .settings {
+    margin-left: 0px; 
+}
+
+.user-icon,
+.settings-icon {
+    color: rgba(223, 223, 223, 0.452); 
+    font-size: 1.1rem;
+    padding: 8px; 
+    transition: background 0.3s ease; 
+}
+
+.user-icon:hover,
+.settings-icon:hover {
+    color: #ffffff96; 
+}
+
+.user-icon:active,
+.settings-icon:active {
+    color: #ffffff96; 
+}
+
+/* Conteneur pour les éléments de navigation et les icônes */
+.icon-container {
+    margin-left: auto; 
+    display: flex; 
+    align-items: center; 
+}
+
+.username-display {
+    font-size: 18px;
+    font-weight: bold;
+    color: #414040; 
+    text-transform: uppercase; 
+    letter-spacing: 1px; 
+    transition: color 0.3s; 
+    cursor: pointer;
+}
+
+.username-display:hover {
+    color: #cc5c00f8; 
+}
+
+
+.user-email {
+    color: #757575;
+    font-size: 0.9em;
+    margin-top: 5px; 
+}

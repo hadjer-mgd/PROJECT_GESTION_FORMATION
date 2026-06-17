@@ -1,0 +1,136 @@
+body {
+ justify-content: center;
+  align-items: center;
+  height: 100vh;
+  
+}
+
+.form-container {
+  margin-top: 2%;
+  margin-left: 9%;
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px #0000004b;
+  width: 82%;
+  height: 85%; 
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.titre{
+  margin-top: 2%;
+  
+  justify-content: center;
+}
+h2 {
+  
+  margin-bottom: 20px;
+  font-weight: bold;
+  font-size: 35px;
+  text-align: center;
+  color: #09566d;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+  margin-top: 1%;
+
+
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  font-weight: bold;
+  color: #09566d;
+}
+
+input, select {
+  padding: 10px;
+  border: 1px solid #09566d;
+  border-radius: 5px;
+}
+
+.password-container {
+  display: flex;
+  align-items: center;
+  border: 1px solid #09566d;
+  border-radius: 5px;
+  padding: 2px;
+}
+
+.password-container input {
+  flex-grow: 1;
+  border: none;
+  outline: none;
+  
+}
+
+.password-container i {
+  cursor: pointer;
+  color: #09566d;
+  margin-left: 5px;
+}
+
+/* Message alert container with fixed height */
+#message-container {
+  min-height: 60px; 
+  margin-top: 5px;
+}
+button {
+  width: 100%;
+  height: 55%;
+  padding: 10px;
+  margin-top: 4%;
+  background-color: #09566d;
+  color: white;
+  font-size: 18px;
+  font-weight: bolder;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #d6800f;
+  color: black;
+}
+
+
+.alert {
+  top: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100%;
+  max-width: 1000px;
+  padding: 5px;
+  text-align: center;
+  border-radius: 5px;
+  font-weight: bold;
+  margin-bottom: 20px; 
+}
+
+.alert-success {
+  color: #0f5132;
+  background-color: #d1e7dd;
+  border-color: #badbcc;
+}
+
+.alert-danger {
+  color: #842029;
+  background-color: #f8d7da;
+  border-color: #f5c2c7;
+}
+
+.form-text {
+    display: block;
+    margin-top: 5px;
+    font-size: 12px;
+    color: #6c757d;
+}

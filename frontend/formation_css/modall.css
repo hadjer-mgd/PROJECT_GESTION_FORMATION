@@ -1,0 +1,218 @@
+/* Fond sombre de la pop-up */
+.moda {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.4);
+    display: none;
+    backdrop-filter: blur(2px); 
+    z-index: 1000;
+}
+
+/* Affichage de la pop-up */
+.moda:target {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    animation: fadeIn 0.3s ease-in-out;
+}
+
+/* Contenu de la pop-up */
+.modal-conten {
+    background: #ebf5ff;
+    width: 90%;
+    max-width: 800px; 
+    padding: 10px 15px;
+    border-radius: 15px;
+    text-align: left;
+    position: absolute; 
+    top: 50%; 
+    left: 50%;
+    transform: translate(-50%, -50%);
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+    font-family: 'Arial', sans-serif;
+}
+
+.modal-conten h2 {
+    font-size: 25px;
+    font-weight: bold;
+    color: #0a5c75;
+    margin-bottom: 10px; 
+    margin-top: 5px;
+text-align: center
+;}
+
+
+
+.input-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+
+.input-row > * {
+    flex: 1; 
+    box-sizing: border-box; 
+    min-width: 100px; 
+    margin-top: 10px;
+}
+
+
+
+
+/* Symbole de fermeture */
+.close {
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    font-size: 26px;
+    color: #666;
+    cursor: pointer;
+    transition: color 0.2s;
+}
+.close:hover {
+    color: #f39c12;
+}
+
+.form-actions {
+    display: block;
+    justify-content: center;
+    text-align: center;
+    margin-top: 10px;
+}
+
+
+
+/* Champs courts limités en taille */
+.short-field input,
+.short-field select {
+    max-width: 100px;
+    width: 100%;
+}
+
+
+
+.modal-conten input,
+.modal-conten select {
+    padding: 8px; 
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    width: 100%; 
+    box-sizing: border-box; 
+}
+
+
+/* État de focus pour les inputs et selects */
+.modal-conten input:focus,
+.modal-conten select:focus {
+    border-color: #0a5c75; 
+    box-shadow: 0 0 6px rgba(10, 92, 117, 0.5); 
+    outline: none; 
+}
+
+.full-width {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 15px;
+}
+.form-group {
+    display: flex;
+    flex-direction: column; 
+    flex: 1 1 200px;
+        margin-bottom: 10px;
+        font-size: 14px;
+
+}
+/* Label style */
+.form-group label {
+    font-weight: 600;
+    margin-bottom: 5px; 
+    font-size: 14px; 
+    color: #333; 
+}
+
+.short-field {
+    flex: 1 1 120px; 
+    min-width: 100px; 
+}
+
+.form-row {
+    display: flex; 
+    flex-wrap: wrap;
+    gap: 15px; 
+    margin-bottom: 10px;
+}
+
+/* Style du bouton */
+#submit-btn {
+    width: 30%;
+
+    background-color: #0a5c75;
+    color: #ffffff;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    margin-top: 15px; 
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+/* État de hover sur le bouton */
+#submit-btn:hover {
+    background-color: #d39420;
+    color: #333;
+    transform: translateY(-2px); 
+}
+
+.action-column {
+    display: flex;
+    align-items: center;
+    gap: 6px; 
+}
+
+.action-column form {
+    margin: 0;
+}
+
+/* Styles pour le bouton de suppression */
+.btn-delete{
+    background-color: #ffffff !important;
+    color: rgb(199, 61, 61) !important;
+    border: none !important;
+    border-radius: 5px !important;
+    padding: 5px 9px !important;
+    font-size: 13px !important;
+    cursor: pointer !important;
+    transition: background-color 0.2s ease, transform 0.2s !important;
+}
+
+/* Couleur au survol pour le bouton de suppression */
+.btn-delete:hover {
+    background-color: #c82333 !important;
+    color: #ebf5ff  !important;
+}
+
+
+.btn-edit{
+    background-color: #ffffff !important;
+    color: rgb(61, 132, 199) !important;
+    border: none !important;
+    border-radius: 5px !important;
+    padding: 5px 9px !important;
+    font-size: 13px !important;
+    cursor: pointer !important;
+    transition: background-color 0.2s ease, transform 0.2s !important;
+}
+
+/* Couleur au survol pour le bouton de edit */
+.btn-edit:hover {
+    background-color: #2d81c5 !important;
+    color: #ebf5ff  !important;
+}

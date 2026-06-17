@@ -1,0 +1,266 @@
+
+
+
+
+/* === MODAL BACKGROUND === */
+.validationinsc,
+.rejectmodal {
+    position: fixed !important;
+    top: 0 !important;
+    left: 0 !important;
+    right: 0 !important;
+    bottom: 0 !important;
+    display: none;
+    background: rgba(0, 0, 0, 0.4);
+    z-index: 9999;
+    justify-content: center !important;
+    align-items: center !important;
+    backdrop-filter: blur(2px);
+}
+
+/* Show Modal */
+.validationinsc.show,
+.rejectmodal.show {
+    display: flex !important;
+}
+
+/* === MODAL CONTENT === */
+.validationinsc-content,
+.rejectmodal-content {
+    position: fixed !important; 
+    top: 50% !important;
+    left: 50% !important;
+    transform: translate(-50%, -50%) !important;
+    background: #ebf5ff;
+    width: 80%;
+    max-width: 550px;
+    padding: 25px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.3);
+    font-family: 'Arial', sans-serif;
+    z-index: 10000;
+    margin: 0 !important;
+}
+
+/* === CLOSE BUTTON === */
+.close {
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    font-size: 28px;
+    color: #666;
+    text-decoration: none;
+    font-weight: bold;
+    cursor: pointer;
+    transition: color 0.2s;
+}
+
+.close:hover {
+    color: #f39c12;
+}
+
+/* === HEADINGS === */
+h3 {
+    font-size: 24px; 
+    color: #0a5c75;
+    margin-bottom: 15px; 
+    font-weight: bold;
+}
+
+/* === PERSON INFO SECTION COMPACTE=== */
+.person-info-modal {
+    background-color: #f8f9fa;
+    padding: 12px 15px; 
+    border-radius: 8px; 
+    margin-bottom: 20px; 
+    border-left: 4px solid #f39c12; 
+    text-align: left;
+    max-width: 100%;
+}
+
+.person-info-modal h4 {
+    color: #2c3e50;
+    margin: 0 0 10px 0; 
+    font-size: 18px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+}
+
+.person-info-modal h4 i {
+    color: #f39c12;
+    margin-right: 2px; 
+    font-size: 1.1em; 
+}
+
+.info-row {
+    display: flex;
+    justify-content:safe;
+    align-items: center;
+    margin-bottom: 8px; 
+    padding: 5px 0; 
+    border-bottom: 1px solid #e9ecef;
+}
+
+.info-row:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+}
+
+.info-label {
+    font-weight: 600;
+    color: #495057;
+    font-size: 13px; 
+    min-width: 100px; 
+}
+
+.info-value {
+    color: #2c3e50;
+    font-weight: 600;
+    font-size: 13px;
+    text-align: right;
+    flex: 1;
+}
+
+.highlight-name {
+    color: #2c3e50;
+    font-weight: bold;
+    font-size: 16px; 
+    
+}
+
+.highlight-matricule {
+    font-weight: bold;
+    color: #e74c3c;
+    font-size: 15px; 
+}
+
+.highlight-formation {
+    color: #3498db;
+    font-weight: 600;
+    font-size: 13px;
+}
+
+/* === FORM SECTION === */
+.form-section {
+    background-color: #f8f9fa;
+    padding: 15px; 
+    border-radius: 8px; 
+    margin-top: 20px; 
+    border: 1px solid #e0e0e0;
+    text-align: left;
+}
+
+.form-section h5 {
+    color: #0a5c75;
+    margin-bottom: 15px; 
+    font-size: 16px; 
+    font-weight: 600;
+    text-align: center;
+}
+
+/* === FORM ELEMENTS === */
+label {
+    font-weight: 600;
+    display: inline;
+    margin-bottom: 5px;
+    color: #555;
+    font-size: 13px;
+}
+
+input[type="date"],
+textarea {
+    width: 100%;
+    padding: 8px 10px; 
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px; 
+    transition: border-color 0.3s ease;
+    box-sizing: border-box;
+}
+
+input[type="date"]:focus,
+textarea:focus {
+    border-color: #f39c12;
+    outline: none;
+    box-shadow: 0 0 3px rgba(243, 156, 18, 0.3); 
+}
+
+textarea {
+    resize: vertical;
+    min-height: 50px; 
+    font-family: inherit;
+}
+
+/* === BUTTON SECTION === */
+.button-section {
+    text-align: right;
+    margin-top: 5px; 
+    padding-top: 8px; 
+    border-top: 1px solid #eee;
+}
+
+button[type="submit"] {
+    background-color: #0a5c75;
+    color: #fff;
+    border: none;
+    padding: 10px 20px; 
+    border-radius: 6px; 
+    cursor: pointer;
+    font-size: 13px; 
+    font-weight: 600;
+    transition: background 0.3s ease;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+button[type="submit"]:hover {
+    background-color: #08475d;
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.15); 
+}
+
+/* === VALIDATION MODAL SPECIFIC === */
+.validationinsc-content .form-section {
+    background-color: #e8f5e8;
+    border-left: 3px solid #28a745; 
+}
+
+.validationinsc-content button[type="submit"] {
+    background-color: #28a745;
+}
+
+.validationinsc-content button[type="submit"]:hover {
+    background-color: #218838;
+}
+
+/* === REJECT MODAL SPECIFIC === */
+.rejectmodal-content .form-section {
+    background-color: #ffeaea;
+    border-left: 3px solid #dc3545; 
+}
+
+.rejectmodal-content button[type="submit"] {
+    background-color: #dc3545;
+}
+
+.rejectmodal-content button[type="submit"]:hover {
+    background-color: #c82333;
+}
+
+/* === ANIMATION === */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translate(-50%, -60%);
+    }
+    to {
+        opacity: 1;
+        transform: translate(-50%, -50%);
+    }
+}
+
+.validationinsc:target .validationinsc-content,
+.rejectmodal:target .rejectmodal-content {
+    animation: fadeIn 0.3s ease-in-out;
+}
